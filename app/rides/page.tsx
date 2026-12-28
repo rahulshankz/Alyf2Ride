@@ -60,7 +60,7 @@ export default function RidesPage() {
           </div>
         ) : (
           <p className="mt-8 text-cream-dim">
-            Nothing scheduled yet — join the WhatsApp group to hear about the
+            Nothing scheduled yet — join the WhatsApp channel to hear about the
             next ride first.
           </p>
         )}

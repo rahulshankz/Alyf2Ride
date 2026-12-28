@@ -28,7 +28,7 @@ export default function HomePage() {
         )}
         <WhatsAppButton
           href={site.whatsapp.communityLink}
-          label="Join the Community"
+          label="Join the Channel"
           variant="secondary"
         />
       </Hero>
@@ -97,7 +97,7 @@ export default function HomePage() {
         ) : (
           <p className="text-cream-dim">
             No rides scheduled right now — check back soon or join the
-            WhatsApp community to hear first.
+            WhatsApp channel to hear first.
           </p>
         )}
       </section>
@@ -109,7 +109,7 @@ export default function HomePage() {
           Your next ride starts with one message.
         </h2>
         <p className="mx-auto mt-6 max-w-xl text-cream-dim">
-          Join the WhatsApp community, respond to announcements, confirm your availability and show up for the ride.
+          Join the WhatsApp channel for announcements and ride updates.
         </p>
         <div className="mt-8 flex flex-wrap justify-center gap-4">
           <WhatsAppButton href={site.whatsapp.communityLink} />

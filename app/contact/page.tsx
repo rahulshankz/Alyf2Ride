@@ -47,9 +47,9 @@ export default function ContactPage() {
               className="card flex items-center justify-between p-5 transition-colors hover:border-rust/50"
             >
               <span>
-                <p className="text-cream">WhatsApp Group</p>
+                <p className="text-cream">WhatsApp Channel</p>
                 <p className="text-sm text-cream-dim">
-                  Fastest way to reach the whole community
+                  Follow our ride updates and community announcements
                 </p>
               </span>
               <span className="text-rust">&rarr;</span>

@@ -45,7 +45,7 @@ export default function Footer() {
               rel="noreferrer"
               className="text-cream-dim hover:text-rust"
             >
-              WhatsApp Community
+              WhatsApp Channel
             </a>
             <a
               href={site.youtube.url}

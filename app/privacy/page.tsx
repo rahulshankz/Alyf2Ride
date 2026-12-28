@@ -11,7 +11,7 @@ const SECTIONS = [
   {
     title: "What We Collect",
     body: [
-      `We collect information you choose to give us directly — mainly your name, email address, and message when you use the contact form on this site, or your phone number and profile details when you join our WhatsApp community.`,
+      `We collect information you choose to give us directly — mainly your name, email address, and message when you use the contact form on this site, or your profile details when you follow our WhatsApp channel.`,
       `We also use Google Analytics to understand how people find and use this site — things like which pages are visited and roughly where visitors are located. Google Analytics uses cookies and collects data such as your IP address, device and browser type, and pages viewed. This data is aggregated and not used by us to identify you personally.`,
     ],
   },
@@ -19,14 +19,14 @@ const SECTIONS = [
     title: "How We Use It",
     body: [
       `Contact form submissions are used only to respond to your message — questions, ride ideas, or feedback.`,
-      `If you join our WhatsApp community, your number and any messages you send are visible to other group members, consistent with how WhatsApp groups normally work. We use group membership to share ride updates, meet points, and community announcements.`,
+      `If you follow our WhatsApp channel, you may receive ride updates and community announcements. Channel privacy and visibility are governed by WhatsApp's channel controls.`,
       `We do not sell, rent, or trade your information to anyone.`,
     ],
   },
   {
     title: "Third-Party Services",
     body: [
-      `Our contact form is processed by Formspree, which receives and forwards submissions to us by email. Our WhatsApp community runs on WhatsApp, operated by Meta. Site usage is measured with Google Analytics, operated by Google. Each of these services has its own privacy policy governing how it handles your data once it reaches them.`,
+      `Our contact form is processed by Formspree, which receives and forwards submissions to us by email. Our WhatsApp channel is operated by WhatsApp, owned by Meta. Site usage is measured with Google Analytics, operated by Google. Each of these services has its own privacy policy governing how it handles your data once it reaches them.`,
       `Photos and videos shared from our rides may also appear on our Instagram and YouTube pages, which are governed by Instagram's and YouTube's own privacy policies.`,
     ],
   },
@@ -39,7 +39,7 @@ const SECTIONS = [
   {
     title: "Your Choices",
     body: [
-      `You can leave our WhatsApp community at any time using WhatsApp's own group controls. You can opt out of Google Analytics tracking across all sites using the Google Analytics Opt-out Browser Add-on, or by using a browser/extension that blocks analytics cookies. To have your contact form details deleted, or to ask us anything about how your information is handled, email us — see below.`,
+      `You can unfollow our WhatsApp channel at any time using WhatsApp's channel controls. You can opt out of Google Analytics tracking across all sites using the Google Analytics Opt-out Browser Add-on, or by using a browser/extension that blocks analytics cookies. To have your contact form details deleted, or to ask us anything about how your information is handled, email us — see below.`,
     ],
   },
   {

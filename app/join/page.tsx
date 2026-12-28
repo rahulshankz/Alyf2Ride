@@ -18,7 +18,7 @@ const STEPS = [
   },
   {
     step: "02",
-    title: "Sign up for the ride and Join the WhatsApp group",
+    title: "Sign up for the ride and Join the WhatsApp channel",
     detail:
       "Scroll down to see the Etiquettes — this is how we ride together, safely and respectfully. Non-negotiable for every member.",
   },
@@ -26,7 +26,7 @@ const STEPS = [
     step: "03",
     title: "Show Up For a Ride",
     detail:
-      "Watch the whatsapp group for the ride updates, and meet everyone at the meet point on time, geared up.",
+      "Watch the WhatsApp channel for ride updates, and meet everyone at the meet point on time, geared up.",
   },
 ];
 

@@ -169,8 +169,8 @@ export default function AboutPage() {
             Today, ALyf2Ride is no longer just our story. It&rsquo;s a
             growing community built on friendship, adventure, and the belief
             that every ride creates memories worth sharing. As we continue
-            expanding our community rides from Bengaluru, with Kochi and
-            Coimbatore next in line, we&rsquo;re excited to welcome more
+            expanding our community rides from Bengaluru, Kochi and
+            Coimbatore, we&rsquo;re excited to welcome more
             riders into the journey.
           </p>
 
