@@ -91,5 +91,30 @@
     "whatsappLink": "https://wa.me/918089213090",
     "rsvpNote": "",
     "instagramHighlight": "https://instagram.com/alyf2ride"
+  },
+  {
+    "slug": "windy-walk-trek-vagamon",
+    "title": "Windy Walk Trek",
+    "type": "Trek",
+    "status": "past",
+    "startDate": "2026-12-13",
+    "endDate": "2026-12-13",
+    "location": "Vagamon, Kerala",
+    "meetPoint": "",
+    "meetTime": "",
+    "itinerary": "Vagamon → Idukki Wildlife Sanctuary → Windy Walk Trek route",
+    "summary": "The Windy Walk Trek (also known as the Vagavanam Trek) is a guided ecotourism hike run by the Kerala Forest Department inside the Idukki Wildlife Sanctuary near Vagamon, featuring rolling grasslands, strong ridge winds, and views toward the Idukki reservoir catchment.",
+    "highlights": [
+      "Rolling grassland landscapes",
+      "Strong winds along the ridges",
+      "Views toward the Idukki reservoir catchment",
+      "Guided ecotourism trek by the Kerala Forest Department"
+    ],
+    "coverImage": "/images/rides/monsoon-ride-idukki-2026.jpg",
+    "coverAspect": "portrait",
+    "gallery": [],
+    "whatsappLink": "https://wa.me/918089213090",
+    "rsvpNote": "",
+    "instagramHighlight": ""
   }
 ]
