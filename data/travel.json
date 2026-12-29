@@ -110,9 +110,18 @@
       "Views toward the Idukki reservoir catchment",
       "Guided ecotourism trek by the Kerala Forest Department"
     ],
-    "coverImage": "/images/rides/monsoon-ride-idukki-2026.jpg",
-    "coverAspect": "portrait",
-    "gallery": [],
+    "coverImage": "/images/windy-walk-trek/IMG_20261213_075321.jpg",
+    "coverAspect": "landscape",
+    "gallery": [
+      "/images/windy-walk-trek/IMG_20261213_075321.jpg",
+      "/images/windy-walk-trek/IMG_20261213_075638.jpg",
+      "/images/windy-walk-trek/IMG_20261213_080447.jpg",
+      "/images/windy-walk-trek/IMG_20261213_080854.jpg",
+      "/images/windy-walk-trek/IMG_20261213_081133.jpg",
+      "/images/windy-walk-trek/IMG_20261213_083743.jpg",
+      "/images/windy-walk-trek/IMG_20261213_085755.jpg",
+      "/images/windy-walk-trek/IMG_20261213_091819.jpg"
+    ],
     "whatsappLink": "https://wa.me/918089213090",
     "rsvpNote": "",
     "instagramHighlight": ""
