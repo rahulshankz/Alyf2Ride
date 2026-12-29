@@ -21,6 +21,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(`${site.url}/`),
   // Metadata and relative image URLs resolve from the custom domain root.
   title: {
     default: `${site.name} — ${site.tagline}`,
