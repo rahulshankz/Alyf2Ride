@@ -10,17 +10,13 @@ export default function RideCard({ ride }: { ride: Ride }) {
       href={`/rides/${ride.slug}`}
       className="card group block overflow-hidden transition-colors hover:border-rust/50"
     >
-      <div
-        className={`relative w-full overflow-hidden bg-charcoal-lighter ${
-          ride.coverAspect === "portrait" ? "aspect-[3/4]" : "aspect-[4/3]"
-        }`}
-      >
+      <div className="relative aspect-[4/3] w-full overflow-hidden bg-charcoal-lighter">
         <Image
           src={withBasePath(ride.coverImage)}
           alt={ride.title}
           fill
           sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-          className={`object-cover transition-transform duration-500 group-hover:scale-105 ${
+          className={`object-contain transition-opacity duration-300 group-hover:opacity-90 ${
             ride.coverPosition === "top"
               ? "object-top"
               : ride.coverPosition === "bottom"
