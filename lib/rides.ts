@@ -53,6 +53,9 @@ export function getPastRides(): Ride[] {
 }
 
 export function getRideBySlug(slug: string): Ride | undefined {
+  if (slug === "ladakh-full-curcuit-2022") {
+    return rides.find((ride) => ride.slug === "ladakh-full-circuit-2022");
+  }
   return rides.find((ride) => ride.slug === slug);
 }
 

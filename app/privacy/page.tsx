@@ -58,7 +58,7 @@ export default function PrivacyPage() {
         <h1 className="mt-3 text-4xl text-cream sm:text-5xl">
           Privacy Policy
         </h1>
-        <p className="mt-4 text-sm text-cream-dim">Last updated July 2026</p>
+        <p className="mt-4 text-sm text-cream-dim">Last updated December 2026</p>
 
         <p className="mt-8 text-lg text-cream-dim">
           {site.name} is a community, not a company — but we still take your

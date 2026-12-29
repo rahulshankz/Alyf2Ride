@@ -16,14 +16,8 @@ const VALUES = [
       "Gear up every time, ride within your limits, and look out for the rider behind you. No ride is worth an injury.",
   },
   {
-    title: "No Egos, No Race Lines",
-    detail:
-      "We're not chasing lap times. The group moves at the pace of its slowest rider, every single time.",
-  },
-  {
-    title: "Community Over Everything",
-    detail:
-      "Fuel stops, breakdowns, punctures — we handle it together. Nobody gets left on the side of the road.",
+    title: "Ride Together",
+    detail: "The group rides together, never leaving anyone behind.",
   },
   {
     title: "Respect the Road",
@@ -168,10 +162,9 @@ export default function AboutPage() {
           <p>
             Today, ALyf2Ride is no longer just our story. It&rsquo;s a
             growing community built on friendship, adventure, and the belief
-            that every ride creates memories worth sharing. As we continue
-            expanding our community rides from Bengaluru, Kochi and
-            Coimbatore, we&rsquo;re excited to welcome more
-            riders into the journey.
+            that every ride creates memories worth sharing. We currently operate
+            out of Bengaluru, Coimbatore and Kochi, and we&rsquo;re excited to
+            welcome more riders into the journey.
           </p>
 
           <p className="border-l-2 border-rust pl-5 text-xl italic text-cream">

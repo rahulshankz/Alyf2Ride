@@ -12,21 +12,21 @@ export const metadata: Metadata = {
 const STEPS = [
   {
     step: "01",
-    title: "DM us on whatsapp or Instagram",
+    title: "DM Us on WhatsApp or Instagram",
     detail:
-      "Hit us up at the whatsapp number in contact section Or DM us on Instagram, all further details and queries about the ride will be answered there.",
+      "Reach us through the WhatsApp number or Instagram account in the Contact section. We'll answer all ride-related questions and share further details there.",
   },
   {
     step: "02",
-    title: "Sign up for the ride and Join the WhatsApp channel",
+    title: "Register for the Ride and Follow the WhatsApp Channel",
     detail:
-      "Scroll down to see the Etiquettes — this is how we ride together, safely and respectfully. Non-negotiable for every member.",
+      "Read our riding etiquette — this is how we ride together, safely and respectfully. It is mandatory for every participant.",
   },
   {
     step: "03",
-    title: "Show Up For a Ride",
+    title: "Arrive for the Ride",
     detail:
-      "Watch the WhatsApp channel for ride updates, and meet everyone at the meet point on time, geared up.",
+      "Watch the WhatsApp channel for ride updates, and meet everyone at the meet point on time and geared up for the ride.",
   },
 ];
 
@@ -36,7 +36,7 @@ export default function JoinPage() {
       <Hero
         eyebrow="Join Us"
         title="Become a Part of the Community"
-        subtitle="Here's exactly how to become part of the community and what we expect from every rider on the road."
+        subtitle="Here's how to join a ride and what we expect from every rider on the road."
         imageSrc="/images/hero/join-hero.jpg"
         imageAlt="Group of riders gathered before a ride start"
         height="full"

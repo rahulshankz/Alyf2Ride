@@ -12,7 +12,9 @@ type Props = {
 };
 
 export function generateStaticParams() {
-  return getAllRides().map((ride) => ({ slug: ride.slug }));
+  const params = getAllRides().map((ride) => ({ slug: ride.slug }));
+  params.push({ slug: "ladakh-full-curcuit-2022" });
+  return params;
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
