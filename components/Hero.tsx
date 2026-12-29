@@ -98,12 +98,12 @@ export default function Hero({
         fill
         priority
         sizes="100vw"
-        className={`object-contain sm:object-cover ${
+        className={`object-cover ${
           imagePosition === "top"
-            ? "sm:object-top"
+            ? "object-top"
             : imagePosition === "bottom"
-              ? "sm:object-bottom"
-              : "sm:object-center"
+              ? "object-bottom"
+              : "object-center"
         }`}
       />
       {textPosition !== "below" && (

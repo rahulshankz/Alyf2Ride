@@ -16,7 +16,7 @@ export default function RideCard({ ride }: { ride: Ride }) {
           alt={ride.title}
           fill
           sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-          className={`object-contain transition-opacity duration-300 group-hover:opacity-90 ${
+          className={`object-cover sm:object-contain transition-opacity duration-300 group-hover:opacity-90 ${
             ride.coverPosition === "top"
               ? "object-top"
               : ride.coverPosition === "bottom"

@@ -46,14 +46,28 @@
      browsers that don't support svh — invalid values are ignored, so
      the second declaration simply overrides the first where supported. */
   .hero-full {
-    height: 92vh;
-    height: 92svh;
-    min-height: 560px;
+    height: 78vh;
+    height: 78svh;
+    min-height: 520px;
   }
 
   .hero-tall {
-    height: 60vh;
-    height: 60svh;
-    min-height: 420px;
+    height: 52vh;
+    height: 52svh;
+    min-height: 360px;
+  }
+
+  @media (min-width: 640px) {
+    .hero-full {
+      height: 92vh;
+      height: 92svh;
+      min-height: 560px;
+    }
+
+    .hero-tall {
+      height: 60vh;
+      height: 60svh;
+      min-height: 420px;
+    }
   }
 }

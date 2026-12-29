@@ -16,7 +16,7 @@ export default function TravelCard({ trip }: { trip: Trip }) {
           alt={trip.title}
           fill
           sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-          className={`object-contain transition-opacity duration-300 group-hover:opacity-90 ${
+          className={`object-cover sm:object-contain transition-opacity duration-300 group-hover:opacity-90 ${
             trip.coverPosition === "top"
               ? "object-top"
               : trip.coverPosition === "bottom"
