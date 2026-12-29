@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     description: site.shortDescription,
     url: site.url,
     siteName: site.name,
-    images: [{ url: "images/og-cover.jpg", width: 1200, height: 630 }],
+    images: [{ url: "/og-cover.jpg", width: 1200, height: 630 }],
     locale: "en_IN",
     type: "website",
   },
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `${site.name} — ${site.tagline}`,
     description: site.shortDescription,
-    images: ["images/og-cover.jpg"],
+    images: ["/og-cover.jpg"],
   },
   icons: {
     icon: withBasePath("/favicon.svg"),
