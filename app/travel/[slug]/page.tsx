@@ -39,19 +39,19 @@ export default async function TravelDetailPage({ params }: Props) {
 
   return (
     <>
-      <section className="relative flex h-[70vh] min-h-[440px] items-end overflow-hidden">
+      <section className="relative flex h-[70vh] min-h-[440px] items-end overflow-hidden bg-charcoal-lighter">
         <Image
           src={withBasePath(trip.coverImage)}
           alt={trip.title}
           fill
           priority
           sizes="100vw"
-          className={`object-cover ${
+          className={`object-contain sm:object-cover ${
             trip.coverPosition === "top"
-              ? "object-top"
+              ? "sm:object-top"
               : trip.coverPosition === "bottom"
-                ? "object-bottom"
-                : "object-center"
+                ? "sm:object-bottom"
+                : "sm:object-center"
           }`}
         />
         <div className="absolute inset-0 bg-gradient-to-t from-charcoal via-charcoal/40 to-charcoal/10" />

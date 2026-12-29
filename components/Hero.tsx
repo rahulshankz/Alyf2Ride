@@ -88,7 +88,7 @@ export default function Hero({
 
   const imageSection = (
     <section
-      className={`relative overflow-hidden ${
+      className={`relative overflow-hidden bg-charcoal-lighter ${
         height === "full" ? "hero-full" : "hero-tall"
       }`}
     >
@@ -98,12 +98,12 @@ export default function Hero({
         fill
         priority
         sizes="100vw"
-        className={`object-cover ${
+        className={`object-contain sm:object-cover ${
           imagePosition === "top"
-            ? "object-top"
+            ? "sm:object-top"
             : imagePosition === "bottom"
-              ? "object-bottom"
-              : "object-center"
+              ? "sm:object-bottom"
+              : "sm:object-center"
         }`}
       />
       {textPosition !== "below" && (

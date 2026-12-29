@@ -41,19 +41,19 @@ export default async function RideDetailPage({ params }: Props) {
 
   return (
     <>
-      <section className="relative flex h-[70vh] min-h-[440px] items-end overflow-hidden">
+      <section className="relative flex h-[70vh] min-h-[440px] items-end overflow-hidden bg-charcoal-lighter">
         <Image
           src={withBasePath(ride.coverImage)}
           alt={ride.title}
           fill
           priority
           sizes="100vw"
-          className={`object-cover ${
+          className={`object-contain sm:object-cover ${
             ride.coverPosition === "top"
-              ? "object-top"
+              ? "sm:object-top"
               : ride.coverPosition === "bottom"
-                ? "object-bottom"
-                : "object-center"
+                ? "sm:object-bottom"
+                : "sm:object-center"
           }`}
         />
         <div className="absolute inset-0 bg-gradient-to-t from-charcoal via-charcoal/40 to-charcoal/10" />
