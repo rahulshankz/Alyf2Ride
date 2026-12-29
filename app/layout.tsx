@@ -21,10 +21,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  // Trailing slash matters: GitHub Pages serves this under /Alyf2Ride/, and
-  // relative image paths below resolve against this base — without the
-  // trailing slash, URL resolution drops the /Alyf2Ride segment entirely.
-  metadataBase: new URL(`${site.url}/`),
+  // Metadata and relative image URLs resolve from the custom domain root.
   title: {
     default: `${site.name} — ${site.tagline}`,
     template: `%s — ${site.name}`,

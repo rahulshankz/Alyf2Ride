@@ -26,9 +26,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     openGraph: {
       title: ride.title,
       description: ride.summary,
-      // Absolute URL built from site.url directly (not metadataBase
-      // resolution) — a leading-slash path resolved against metadataBase
-      // drops the /Alyf2Ride basePath segment entirely.
+      // Absolute cover image URL built from the configured site domain.
       images: [{ url: `${site.url}${ride.coverImage}` }],
     },
   };
