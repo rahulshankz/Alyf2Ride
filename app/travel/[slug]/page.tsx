@@ -143,6 +143,19 @@ export default async function TravelDetailPage({ params }: Props) {
               View Highlights on Instagram
             </a>
           )}
+
+          <p className="mt-6 text-sm text-cream-dim">
+            For queries about the places covered or itinerary, DM{" "}
+            <a
+              href="https://www.instagram.com/alyf2ride/"
+              target="_blank"
+              rel="noreferrer"
+              className="text-cream underline"
+            >
+              @alyf2ride
+            </a>
+            .
+          </p>
         </aside>
       </section>
 
