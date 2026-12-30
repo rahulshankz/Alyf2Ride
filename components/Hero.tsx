@@ -24,6 +24,10 @@ type HeroProps = {
   // "tight" pulls the text closer to the top/bottom edge of the image
   // (smaller padding) instead of the default roomier inset.
   textInset?: "normal" | "tight";
+  // Mobile users get an unobstructed image, with text and CTAs rendered below it.
+  // Set this to "overlay" to keep the existing overlaid behavior on phones.
+  mobileTextPosition?: "below" | "overlay";
+  mobileTextEdge?: "top" | "bottom";
 };
 
 export default function Hero({
@@ -40,9 +44,12 @@ export default function Hero({
   textPosition = "bottom",
   childrenPosition,
   textInset = "normal",
+  mobileTextPosition = "below",
+  mobileTextEdge,
 }: HeroProps) {
   const ctaPosition = childrenPosition ?? textPosition;
   const ctaInTextBlock = ctaPosition === textPosition;
+  const activeMobileTextEdge = mobileTextEdge ?? (textPosition === "top" ? "top" : "bottom");
   // Overlaid text needs its own contrast guarantee — the gradient alone
   // isn't reliably dark everywhere behind it (e.g. a bright patch of a
   // photo near the text block's edge, before the gradient reaches its
@@ -109,7 +116,11 @@ export default function Hero({
       {textPosition !== "below" && (
         <div
           className={`absolute inset-0 ${
-            textPosition === "top" ? "bg-gradient-to-b" : "bg-gradient-to-t"
+            mobileTextPosition === "below" ? "hidden sm:block " : ""
+          }${
+            activeMobileTextEdge === "top"
+              ? `bg-gradient-to-b ${textPosition === "top" ? "sm:bg-gradient-to-b" : "sm:bg-gradient-to-t"}`
+              : `bg-gradient-to-t ${textPosition === "top" ? "sm:bg-gradient-to-b" : "sm:bg-gradient-to-t"}`
           } ${
             overlay === "light"
               ? "from-charcoal/70 via-charcoal/20 to-transparent"
@@ -120,8 +131,8 @@ export default function Hero({
       {textPosition !== "below" && !ctaInTextBlock && ctaPosition !== "below" && (
         <div
           className={`absolute inset-x-0 ${
-            ctaPosition === "top" ? "top-0 bg-gradient-to-b" : "bottom-0 bg-gradient-to-t"
-          } h-1/3 ${
+            mobileTextPosition === "below" ? "hidden sm:block " : ""
+          }${ctaPosition === "top" ? "top-0 bg-gradient-to-b" : "bottom-0 bg-gradient-to-t"} h-1/3 ${
             overlay === "light"
               ? "from-charcoal/70 via-charcoal/20 to-transparent"
               : "from-charcoal via-charcoal/40 to-transparent"
@@ -132,11 +143,19 @@ export default function Hero({
       {textPosition !== "below" && (
         <div
           className={`absolute inset-x-0 z-10 mx-auto w-full max-w-6xl px-6 sm:px-8 ${
-            textPosition === "top"
-              ? "top-0 pt-6 sm:pt-8"
-              : textInset === "tight"
-                ? "bottom-0 pb-2 sm:pb-3"
-                : "bottom-0 pb-16 sm:pb-20"
+            mobileTextPosition === "below" ? "hidden sm:block " : ""
+          }${
+            activeMobileTextEdge === "top"
+              ? `top-0 pt-6 ${textPosition === "top"
+                  ? "sm:top-0 sm:pt-8"
+                  : textInset === "tight"
+                    ? "sm:bottom-0 sm:top-auto sm:pt-0 sm:pb-3"
+                    : "sm:bottom-0 sm:top-auto sm:pt-0 sm:pb-20"}`
+              : textPosition === "top"
+                ? "top-0 pt-6 sm:pt-8"
+                : textInset === "tight"
+                  ? "bottom-0 pb-2 sm:pb-3"
+                  : "bottom-0 pb-16 sm:pb-20"
           }`}
         >
           {textBlock}
@@ -146,8 +165,8 @@ export default function Hero({
       {children && !ctaInTextBlock && ctaPosition !== "below" && (
         <div
           className={`absolute inset-x-0 z-10 mx-auto flex w-full max-w-6xl flex-wrap gap-4 px-6 sm:px-8 ${
-            ctaPosition === "top" ? "top-0 pt-6 sm:pt-8" : "bottom-0 pb-16 sm:pb-20"
-          }`}
+            mobileTextPosition === "below" ? "hidden sm:flex " : ""
+          }${ctaPosition === "top" ? "top-0 pt-6 sm:pt-8" : "bottom-0 pb-16 sm:pb-20"}`}
         >
           {children}
         </div>
@@ -160,6 +179,20 @@ export default function Hero({
       <>
         {imageSection}
         <div className="mx-auto w-full max-w-6xl px-6 pb-20 pt-8 sm:px-8 sm:pt-10 lg:pb-28">
+          {textBlock}
+          {children && !ctaInTextBlock && (
+            <div className="mt-8 flex flex-wrap gap-4">{children}</div>
+          )}
+        </div>
+      </>
+    );
+  }
+
+  if (mobileTextPosition === "below") {
+    return (
+      <>
+        {imageSection}
+        <div className="mx-auto w-full max-w-6xl px-6 pb-12 pt-8 sm:hidden sm:px-8">
           {textBlock}
           {children && !ctaInTextBlock && (
             <div className="mt-8 flex flex-wrap gap-4">{children}</div>

@@ -22,6 +22,8 @@ export default function TravelPage() {
         imageAlt="River crossing through the Netharavathi forest trail"
         height="tall"
         textInset="tight"
+        mobileTextPosition="overlay"
+        mobileTextEdge="top"
       />
 
       <section className="section">
