@@ -67,7 +67,7 @@ export default function Hero({
         </p>
       )}
       <h1
-        className={`max-w-3xl text-4xl leading-[0.95] text-cream sm:text-6xl lg:text-7xl ${textShadow}`}
+        className={`max-w-[16rem] text-2xl leading-[0.95] text-cream sm:max-w-3xl sm:text-6xl lg:text-7xl ${textShadow}`}
       >
         {title}
       </h1>

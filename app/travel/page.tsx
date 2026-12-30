@@ -21,9 +21,10 @@ export default function TravelPage() {
         imageSrc="/images/travel/netharavathi-trek/nethravati-8.jpg"
         imageAlt="River crossing through the Netharavathi forest trail"
         height="tall"
+        textPosition="bottom"
         textInset="tight"
         mobileTextPosition="overlay"
-        mobileTextEdge="top"
+        mobileTextEdge="bottom"
       />
 
       <section className="section">
