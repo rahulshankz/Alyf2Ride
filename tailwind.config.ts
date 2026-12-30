@@ -33,8 +33,8 @@ const config: Config = {
         },
       },
       fontFamily: {
-        heading: ["var(--font-oswald)", "sans-serif"],
-        body: ["var(--font-inter)", "sans-serif"],
+        heading: ["Arial Narrow", "Roboto Condensed", "Impact", "sans-serif"],
+        body: ["Inter", "Arial", "sans-serif"],
       },
       backgroundImage: {
         "grain-fade":
