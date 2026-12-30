@@ -83,8 +83,41 @@ export function getGalleryImages(): GalleryImage[] {
     }));
   });
 
+  const organizedRideImages = getOrganizedFolderImages(
+    path.join(process.cwd(), "public/images/rides"),
+    "/images/rides",
+    getAllRides(),
+    "/rides",
+    "ride"
+  );
+
+  const organizedTripImages = getOrganizedFolderImages(
+    path.join(process.cwd(), "public/images/travel"),
+    "/images/travel",
+    getAllTrips(),
+    "/travel",
+    "trip"
+  );
+
+  const hillCrestImages = fs.existsSync(path.join(process.cwd(), "public/images/Hill-Crest-Haven"))
+    ? fs.readdirSync(path.join(process.cwd(), "public/images/Hill-Crest-Haven"))
+        .filter((file) => VALID_EXTENSIONS.has(path.extname(file).toLowerCase()))
+        .map((file) => ({
+          src: `/images/Hill-Crest-Haven/${encodeURIComponent(file)}`,
+          alt: "Hill Crest Haven trip photo",
+          label: "Hill Crest Haven",
+        }))
+    : [];
+
   const seen = new Set<string>();
-  const deduped = [...rideImages, ...tripImages, ...getUnaffiliatedImages()].filter(
+  const deduped = [
+    ...rideImages,
+    ...tripImages,
+    ...organizedRideImages,
+    ...organizedTripImages,
+    ...hillCrestImages,
+    ...getUnaffiliatedImages(),
+  ].filter(
     (image) => {
       if (seen.has(image.src)) return false;
       seen.add(image.src);
@@ -93,4 +126,62 @@ export function getGalleryImages(): GalleryImage[] {
   );
 
   return seededShuffle(deduped);
+}
+
+function getOrganizedFolderImages(
+  baseDir: string,
+  webPrefix: string,
+  records: Array<{ slug: string; title: string }>,
+  hrefPrefix: string,
+  typeLabel: string
+): GalleryImage[] {
+  if (!fs.existsSync(baseDir)) return [];
+
+  const normalize = (value: string) =>
+    value.toLowerCase().replace(/[^a-z0-9]/g, "");
+
+  const folderRecords = records.map((record) => ({
+    record,
+    normalizedSlug: normalize(record.slug),
+  }));
+
+  const images: GalleryImage[] = [];
+
+  function scan(directory: string, relativeFolder = "") {
+    for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
+      const fullPath = path.join(directory, entry.name);
+      const relativePath = path.join(relativeFolder, entry.name);
+
+      if (entry.isDirectory()) {
+        scan(fullPath, relativePath);
+        continue;
+      }
+
+      if (!VALID_EXTENSIONS.has(path.extname(entry.name).toLowerCase())) continue;
+
+      const folderName = relativeFolder.split(path.sep)[0] ?? "";
+      const match = folderRecords.find(({ normalizedSlug }) =>
+        normalizedSlug === normalize(folderName)
+      );
+
+      const src = `${webPrefix}/${relativePath.split(path.sep).join("/")}`;
+      if (match) {
+        images.push({
+          src,
+          alt: `${match.record.title} — ${typeLabel} photo`,
+          label: match.record.title,
+          href: `${hrefPrefix}/${match.record.slug}`,
+        });
+      } else {
+        images.push({
+          src,
+          alt: `${folderName ? folderName.replace(/[-_]+/g, " ") : typeLabel} — ${typeLabel} photo`,
+          label: folderName ? folderName.replace(/[-_]+/g, " ") : "ALyf2Ride",
+        });
+      }
+    }
+  }
+
+  scan(baseDir);
+  return images;
 }

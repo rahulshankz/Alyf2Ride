@@ -5,7 +5,7 @@ import { getPastTrips } from "@/lib/travel";
 import site from "@/data/site.json";
 
 export const metadata: Metadata = {
-  title: "Travel & Beyond",
+  title: "Journeys Beyond the Road",
   description: `Treks, cruises, road trips and other journeys from ${site.name}.`,
 };
 
@@ -16,10 +16,10 @@ export default function TravelPage() {
     <>
       <Hero
         eyebrow="Beyond Two Wheels"
-        title="Travel & Beyond"
-        subtitle="From mountain treks to coastal cruises and cross-country road trips — every trip is logged here, route and how to join. Scroll down for the archive."
-        imageSrc="/images/hero/group-story2.jpg"
-        imageAlt="Group photo of riders posing with their cars on a misty mountain road"
+        title="Journeys Beyond the Road"
+        subtitle="Explore mountain treks, coastal cruises and other adventures beyond motorcycle rides."
+        imageSrc="/images/travel/netharavathi-trek/nethravati-6.jpg"
+        imageAlt="River crossing through the Netharavathi forest trail"
         height="tall"
         textInset="tight"
       />

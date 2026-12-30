@@ -97,6 +97,20 @@ export default function AboutPage() {
             , proving that unforgettable memories don&rsquo;t always require
             months of planning.
           </p>
+
+          <div className="relative aspect-[16/9] w-full overflow-hidden rounded-sm bg-charcoal-lighter">
+            <Image
+              src={withBasePath("/images/group-story2.jpg")}
+              alt="ALyf2Ride riders during an early journey"
+              fill
+              sizes="(min-width: 768px) 768px, 100vw"
+              className="object-cover"
+            />
+          </div>
+          <p className="-mt-3 text-center text-sm italic text-cream-dim/80">
+            From the Rameswaram–Kodaikanal trip, 2017
+          </p>
+
           <p>
             As life moved on and careers began, the rides didn&rsquo;t stop.
             Despite demanding work schedules and different cities, we
@@ -127,13 +141,13 @@ export default function AboutPage() {
             an identity. That Ladakh expedition changed everything.
           </p>
           <p>
-            Since then, annual mountain expeditions have become a tradition.
-            We&rsquo;ve explored some of the most breathtaking landscapes in
-            the Himalayas, completing rides across:
+            Since then, expeditions across mountains and beyond have become a
+            tradition. We&rsquo;ve explored remarkable landscapes across
+            the Himalayas and the Indian subcontinent, completing rides across:
           </p>
 
           <ul className="space-y-2 py-1">
-            {["Ladakh", "Spiti Valley", "Zanskar", "Nepal", "Tawang"].map(
+            {["Ladakh", "Spiti Valley", "Zanskar", "Nepal", "Tawang", "Rann of Kutch"].map(
               (place) => (
                 <li key={place} className="flex gap-3 text-cream-dim">
                   <span className="text-rust">—</span>
@@ -157,7 +171,9 @@ export default function AboutPage() {
             </strong>
             . It marked the beginning of a new vision: bringing together
             riders who share the same passion for exploration, responsible
-            riding, and meaningful experiences.
+            riding, and meaningful experiences. We also started our first{" "}
+            <strong className="font-semibold text-cream">Monsoon Trails</strong>{" "}
+            ride from Kochi.
           </p>
           <p>
             Today, ALyf2Ride is no longer just our story. It&rsquo;s a
