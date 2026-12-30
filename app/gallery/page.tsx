@@ -18,8 +18,8 @@ export default function GalleryPage() {
         eyebrow="Gallery"
         title="Moments From The Road"
         subtitle="A running archive of every ride — swap in your own shots as they come in."
-        imageSrc="/images/hero/gallery-hero.jpg"
-        imageAlt="Wide shot of riders on an open highway"
+        imageSrc="/images/gallery/15.jpeg"
+        imageAlt="ALyf2Ride gallery cover photo"
         height="tall"
         textPosition="top"
       />

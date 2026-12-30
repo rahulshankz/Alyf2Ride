@@ -18,7 +18,7 @@ export default function TravelPage() {
         eyebrow="Beyond Two Wheels"
         title="Journeys Beyond the Road"
         subtitle="Explore mountain treks, coastal cruises and other adventures beyond motorcycle rides."
-        imageSrc="/images/travel/netharavathi-trek/nethravati-6.jpg"
+        imageSrc="/images/travel/netharavathi-trek/nethravati-8.jpg"
         imageAlt="River crossing through the Netharavathi forest trail"
         height="tall"
         textInset="tight"
