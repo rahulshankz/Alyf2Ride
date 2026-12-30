@@ -38,7 +38,7 @@ export default function RideCard({ ride }: { ride: Ride }) {
 
       <div className="p-5">
         <p className="eyebrow">
-          {formatDateRange(ride.startDate, ride.endDate)} &middot;{" "}
+          {ride.dateLabel || formatDateRange(ride.startDate, ride.endDate)} &middot;{" "}
           {ride.location}
         </p>
         <h3 className="mt-2 text-xl text-cream">{ride.title}</h3>
@@ -48,7 +48,7 @@ export default function RideCard({ ride }: { ride: Ride }) {
         <div className="mt-4 flex gap-4 text-xs uppercase tracking-wider text-cream-dim">
           <span>{ride.difficulty}</span>
           {ride.type && <span>{ride.type}</span>}
-          <span>{ride.distanceKm} km</span>
+          <span>{ride.distanceLabel || `${ride.distanceKm} km`}</span>
         </div>
       </div>
     </Link>

@@ -30,6 +30,9 @@ export type Ride = {
   rsvpNote: string;
   priceNote: string;
   instagramHighlight?: string;
+  routeGuidePdf?: string;
+  dateLabel?: string;
+  distanceLabel?: string;
 };
 
 const rides = ridesData as Ride[];

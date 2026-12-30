@@ -254,7 +254,8 @@
     "whatsappLink": "",
     "rsvpNote": "",
     "priceNote": "",
-    "instagramHighlight": "https://www.instagram.com/stories/highlights/18326448298194218/"
+    "instagramHighlight": "https://www.instagram.com/stories/highlights/18326448298194218/",
+    "routeGuidePdf": "/downloads/ladakh-zanskar-expedition-21-day-route-guide.pdf"
   },
   {
     "slug": "spiti-circuit-2023",
@@ -406,6 +407,29 @@
     "gallery": [],
     "whatsappLink": "",
     "rsvpNote": "",
+    "priceNote": "",
+    "instagramHighlight": ""
+  },
+  {
+    "slug": "sundowner-circuit-blore-edition-season-2",
+    "title": "Sundowner: B'lore Edition - Season 2",
+    "status": "upcoming",
+    "startDate": "2027-02-01",
+    "endDate": "2027-02-28",
+    "dateLabel": "Feb 2027 · Stay tuned!",
+    "location": "Bengaluru, Karnataka",
+    "meetPoint": "To be announced",
+    "meetTime": "To be announced",
+    "difficulty": "Easy",
+    "distanceKm": 250,
+    "distanceLabel": "250–400 km",
+    "route": "Route and itinerary to be announced",
+    "summary": "Sundowner: B'lore Edition returns for Season 2. Date: Feb 2027. Stay tuned!",
+    "highlights": [],
+    "coverImage": "/images/rides/sundowner-circuit-blore-edition/sundowner-circuit-blore-edition.jpg",
+    "gallery": [],
+    "whatsappLink": "",
+    "rsvpNote": "Details will be announced soon.",
     "priceNote": "",
     "instagramHighlight": ""
   }

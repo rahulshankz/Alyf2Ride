@@ -28,6 +28,7 @@ type HeroProps = {
   // Set this to "overlay" to keep the existing overlaid behavior on phones.
   mobileTextPosition?: "below" | "overlay";
   mobileTextEdge?: "top" | "bottom";
+  mobileSubtitleLines?: 3 | 5;
 };
 
 export default function Hero({
@@ -46,6 +47,7 @@ export default function Hero({
   textInset = "normal",
   mobileTextPosition = "overlay",
   mobileTextEdge = "bottom",
+  mobileSubtitleLines = 5,
 }: HeroProps) {
   const ctaPosition = childrenPosition ?? textPosition;
   const ctaInTextBlock = ctaPosition === textPosition;
@@ -61,7 +63,7 @@ export default function Hero({
     <>
       {eyebrow && (
         <p
-          className={`eyebrow ${textShadow} ${textPosition === "top" ? "mb-2" : "mb-4"}`}
+          className={`eyebrow ${textShadow} mb-2 sm:${textPosition === "top" ? "mb-2" : "mb-4"}`}
         >
           {eyebrow}
         </p>
@@ -73,22 +75,32 @@ export default function Hero({
       </h1>
       {tagline && (
         <p
-          className={`mt-3 max-w-xl font-heading text-base uppercase tracking-widest text-amber sm:text-lg ${textShadow}`}
+          className={`mt-3 max-w-xl font-heading text-sm uppercase tracking-widest text-amber sm:text-lg ${textShadow}`}
         >
           {tagline}
         </p>
       )}
       {subtitle && (
         <p
-          className={`line-clamp-5 max-w-xl text-lg text-cream-dim sm:line-clamp-none ${textShadow} ${
-            textPosition === "top" ? "mt-2" : "mt-4"
+          className={`w-full max-w-[calc(100vw-3rem)] text-base leading-snug text-cream-dim sm:max-w-xl sm:text-lg sm:line-clamp-none ${textShadow} ${
+            textPosition === "top" ? "mt-2" : "mt-3 sm:mt-4"
           }`}
         >
-          {subtitle}
+          {subtitle.includes("One life. Endless roads. A life to ride.") ? (
+            <>
+              {subtitle.replace("One life. Endless roads. A life to ride.", "")}
+              {" "}
+              <span className="font-heading uppercase tracking-wide text-amber">
+                One life. Endless roads. A life to ride.
+              </span>
+            </>
+          ) : (
+            subtitle
+          )}
         </p>
       )}
       {children && ctaInTextBlock && (
-        <div className="mt-8 flex flex-wrap gap-4">{children}</div>
+        <div className="mt-5 flex flex-wrap gap-4 sm:mt-8">{children}</div>
       )}
       {children && !ctaInTextBlock && mobileTextPosition === "overlay" && (
         <div className="mt-6 flex flex-wrap gap-4 sm:hidden">{children}</div>

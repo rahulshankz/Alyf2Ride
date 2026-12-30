@@ -60,7 +60,7 @@ export default async function RideDetailPage({ params }: Props) {
         <div className="relative z-10 mx-auto w-full max-w-6xl px-6 pb-14 sm:px-8">
           <p className="eyebrow mb-4">
             {ride.status === "upcoming" ? "Upcoming Ride" : "Past Ride"} ·{" "}
-            {formatDateRange(ride.startDate, ride.endDate)}
+            {ride.dateLabel || formatDateRange(ride.startDate, ride.endDate)}
           </p>
           <h1 className="max-w-3xl text-3xl leading-[1.05] text-cream sm:text-5xl sm:leading-[0.95] lg:text-6xl">
             {ride.title}
@@ -97,7 +97,7 @@ export default async function RideDetailPage({ params }: Props) {
             <div className="flex justify-between gap-4 border-b border-cream/10 pb-3">
               <dt className="text-cream-dim">Dates</dt>
               <dd className="text-right text-cream">
-                {formatDateRange(ride.startDate, ride.endDate)}
+                {ride.dateLabel || formatDateRange(ride.startDate, ride.endDate)}
               </dd>
             </div>
             <div className="flex justify-between gap-4 border-b border-cream/10 pb-3">
@@ -128,7 +128,9 @@ export default async function RideDetailPage({ params }: Props) {
             )}
             <div className="flex justify-between gap-4 pb-1">
               <dt className="text-cream-dim">Distance</dt>
-              <dd className="text-right text-cream">{ride.distanceKm} km</dd>
+              <dd className="text-right text-cream">
+                {ride.distanceLabel || `${ride.distanceKm} km`}
+              </dd>
             </div>
           </dl>
 
@@ -136,7 +138,7 @@ export default async function RideDetailPage({ params }: Props) {
             <p className="mt-6 text-sm text-cream-dim">{ride.priceNote}</p>
           )}
 
-          {ride.status === "upcoming" && (
+          {ride.status === "upcoming" && ride.whatsappLink && (
             <div className="mt-6 flex flex-col gap-3">
               <WhatsAppButton href={ride.whatsappLink} label="RSVP on WhatsApp" />
               {ride.rsvpNote && (
@@ -153,6 +155,16 @@ export default async function RideDetailPage({ params }: Props) {
               className="btn-secondary mt-3 w-full"
             >
               View Highlights on Instagram
+            </a>
+          )}
+
+          {ride.routeGuidePdf && (
+            <a
+              href={withBasePath(ride.routeGuidePdf)}
+              download
+              className="btn-secondary mt-3 w-full"
+            >
+              Download 21-Day Route Guide
             </a>
           )}
 

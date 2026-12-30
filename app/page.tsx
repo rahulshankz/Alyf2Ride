@@ -22,9 +22,14 @@ export default function HomePage() {
         imageAlt="Riders on a misty mountain road at dusk"
         mobileTextPosition="overlay"
         mobileTextEdge="bottom"
+        textInset="tight"
+        mobileSubtitleLines={3}
       >
         {nextRide && (
-          <Link href={`/rides/${nextRide.slug}`} className="btn-primary">
+          <Link
+            href={`/rides/${nextRide.slug}`}
+            className="btn-primary hidden sm:inline-flex"
+          >
             Next Ride: {nextRide.title}
           </Link>
         )}
