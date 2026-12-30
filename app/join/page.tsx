@@ -41,6 +41,8 @@ export default function JoinPage() {
         imageAlt="Group of riders gathered before a ride start"
         height="full"
         textPosition="top"
+        mobileTextPosition="overlay"
+        mobileTextEdge="bottom"
         childrenPosition="bottom"
       >
         <WhatsAppButton href={site.whatsapp.communityLink} />

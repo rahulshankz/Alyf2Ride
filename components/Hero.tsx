@@ -90,6 +90,9 @@ export default function Hero({
       {children && ctaInTextBlock && (
         <div className="mt-8 flex flex-wrap gap-4">{children}</div>
       )}
+      {children && !ctaInTextBlock && mobileTextPosition === "overlay" && (
+        <div className="mt-6 flex flex-wrap gap-4 sm:hidden">{children}</div>
+      )}
     </>
   );
 
@@ -164,9 +167,9 @@ export default function Hero({
 
       {children && !ctaInTextBlock && ctaPosition !== "below" && (
         <div
-          className={`absolute inset-x-0 z-10 mx-auto flex w-full max-w-6xl flex-wrap gap-4 px-6 sm:px-8 ${
-            mobileTextPosition === "below" ? "hidden sm:flex " : ""
-          }${ctaPosition === "top" ? "top-0 pt-6 sm:pt-8" : "bottom-0 pb-16 sm:pb-20"}`}
+          className={`absolute inset-x-0 z-10 mx-auto hidden w-full max-w-6xl flex-wrap gap-4 px-6 sm:flex sm:px-8 ${
+            ctaPosition === "top" ? "top-0 pt-6 sm:pt-8" : "bottom-0 pb-16 sm:pb-20"
+          }`}
         >
           {children}
         </div>

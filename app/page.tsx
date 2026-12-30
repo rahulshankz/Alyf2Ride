@@ -21,7 +21,7 @@ export default function HomePage() {
         imageSrc="/images/hero/home-hero.jpg"
         imageAlt="Riders on a misty mountain road at dusk"
         mobileTextPosition="overlay"
-        mobileTextEdge="top"
+        mobileTextEdge="bottom"
       >
         {nextRide && (
           <Link href={`/rides/${nextRide.slug}`} className="btn-primary">
