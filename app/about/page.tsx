@@ -35,7 +35,7 @@ export default function AboutPage() {
         imageSrc="/images/hero/about-hero.jpg"
         imageAlt="Riders posing with their motorcycles against the Ladakh mountains"
         height="tall"
-        textPosition="below"
+        textPosition="bottom"
       />
 
       <section className="section">

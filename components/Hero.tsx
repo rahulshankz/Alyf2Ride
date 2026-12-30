@@ -44,8 +44,8 @@ export default function Hero({
   textPosition = "bottom",
   childrenPosition,
   textInset = "normal",
-  mobileTextPosition = "below",
-  mobileTextEdge,
+  mobileTextPosition = "overlay",
+  mobileTextEdge = "bottom",
 }: HeroProps) {
   const ctaPosition = childrenPosition ?? textPosition;
   const ctaInTextBlock = ctaPosition === textPosition;
@@ -151,11 +151,11 @@ export default function Hero({
                   : textInset === "tight"
                     ? "sm:bottom-0 sm:top-auto sm:pt-0 sm:pb-3"
                     : "sm:bottom-0 sm:top-auto sm:pt-0 sm:pb-20"}`
-              : textPosition === "top"
-                ? "top-0 pt-6 sm:pt-8"
-                : textInset === "tight"
-                  ? "bottom-0 pb-2 sm:pb-3"
-                  : "bottom-0 pb-16 sm:pb-20"
+              : `bottom-0 ${textInset === "tight" ? "pb-2" : "pb-16"} ${textPosition === "top"
+                  ? "sm:top-0 sm:pt-6"
+                  : textInset === "tight"
+                    ? "sm:bottom-0 sm:top-auto sm:pb-3"
+                    : "sm:bottom-0 sm:top-auto sm:pb-20"}`
           }`}
         >
           {textBlock}
