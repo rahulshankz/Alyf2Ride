@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Oswald, Inter } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -7,15 +7,23 @@ import Analytics from "@/components/Analytics";
 import { withBasePath } from "@/lib/basePath";
 import site from "@/data/site.json";
 
-const oswald = Oswald({
-  subsets: ["latin"],
-  weight: ["500", "600", "700"],
+const oswald = localFont({
+  src: [
+    { path: "../public/fonts/Oswald-500.ttf", weight: "500", style: "normal" },
+    { path: "../public/fonts/Oswald-600.ttf", weight: "600", style: "normal" },
+    { path: "../public/fonts/Oswald-700.ttf", weight: "700", style: "normal" },
+  ],
   variable: "--font-oswald",
   display: "swap",
 });
 
-const inter = Inter({
-  subsets: ["latin"],
+const inter = localFont({
+  src: [
+    { path: "../public/fonts/Inter-400.ttf", weight: "400", style: "normal" },
+    { path: "../public/fonts/Inter-500.ttf", weight: "500", style: "normal" },
+    { path: "../public/fonts/Inter-600.ttf", weight: "600", style: "normal" },
+    { path: "../public/fonts/Inter-700.ttf", weight: "700", style: "normal" },
+  ],
   variable: "--font-inter",
   display: "swap",
 });
