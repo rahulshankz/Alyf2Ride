@@ -132,7 +132,7 @@ export default function AboutPage() {
           <p>
             When the world opened up again, so did our ambitions. In{" "}
             <strong className="font-semibold text-cream">2022</strong>, just
-            before embarking on our long-awaited 22-day dream ride to
+            before embarking on our long-awaited 24-day dream ride to
             Ladakh, we officially launched{" "}
             <strong className="font-semibold text-cream">
               {site.name}

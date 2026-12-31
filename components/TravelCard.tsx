@@ -32,7 +32,7 @@ export default function TravelCard({ trip }: { trip: Trip }) {
               : "bg-charcoal/80 text-cream-dim"
           }`}
         >
-          {trip.status === "upcoming" ? "Upcoming" : "Past Trip"}
+          {trip.status === "upcoming" ? "Upcoming" : "Completed"}
         </span>
       </div>
 
