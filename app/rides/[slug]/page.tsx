@@ -147,6 +147,15 @@ export default async function RideDetailPage({ params }: Props) {
             </div>
           )}
 
+          {ride.interestedLink && (
+            <div className="mt-6 flex flex-col gap-3">
+              <WhatsAppButton href={ride.interestedLink} label="I'm interested" />
+              {ride.rsvpNote && (
+                <p className="text-xs text-cream-dim">{ride.rsvpNote}</p>
+              )}
+            </div>
+          )}
+
           {ride.instagramHighlight && (
             <a
               href={ride.instagramHighlight}

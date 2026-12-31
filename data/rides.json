@@ -303,14 +303,14 @@
     "title": "Ladakh Full Circuit 2022",
     "status": "past",
     "startDate": "2022-05-13",
-    "endDate": "2022-06-06",
+    "endDate": "2022-06-05",
     "location": "Leh, Ladakh",
     "meetPoint": "",
     "meetTime": "",
     "difficulty": "Adventure",
     "distanceKm": 3324,
     "route": "Delhi → Ludhiana → Srinagar → Kargil → Leh → Nubra → Hunder → Pangong → Hanle → UmlingLa → Karu → Jispa → Manali → Kasol → Delhi",
-    "summary": "The ride that started it all — 25 days and over 3,300 km through Ladakh via Srinagar and Kargil, into the sand dunes of Nubra and Hunder, along Pangong and Hanle to UmlingLa, and home via Manali and Kasol. The expedition that launched ALyf2Ride as a community.",
+    "summary": "A 24-day, 3,300 km expedition through Ladakh via Srinagar and Kargil, into the sand dunes of Nubra and Hunder, along Pangong and Hanle to UmlingLa, and home via Manali and Kasol. This is the expedition that officially launched ALyf2Ride as a community.",
     "highlights": [
       "Nubra Valley and the sand dunes at Hunder",
       "Pangong Tso and the remote Hanle plateau",
@@ -344,18 +344,18 @@
     "title": "B'lore to Mumbai",
     "status": "past",
     "startDate": "2019-10-26",
-    "endDate": "2019-11-03",
+    "endDate": "2019-11-04",
     "location": "Mumbai, Maharashtra",
     "meetPoint": "",
     "meetTime": "",
     "difficulty": "Adventure",
     "distanceKm": 2270,
     "route": "Bengaluru → Dandeli → Kolhapur → Mahabaleshwar → Lonavala → Mumbai → Bengaluru",
-    "summary": "The ride that started it all — the group's first long-distance expedition, 10 days on the road from Bengaluru to Mumbai and back, October 26 to November 3, 2019. Four bikes, seven riders, and the trip that planted the seed for ALyf2Ride.",
+    "summary": "The ride that started it all — the group's first long-distance expedition, 10 days on the road from Bengaluru to Mumbai and back, October 26 to November 4, 2019. Four bikes, seven riders, and the trip that planted the seed for ALyf2Ride.",
     "highlights": [
       "The group's first long-distance ride together",
       "4 bikes, 7 riders, 10 days on the road",
-      "October 26 – November 3, 2019"
+      "October 26 – November 4, 2019"
     ],
     "coverImage": "/images/rides/mumbai-2019/mumbai-2019_20.jpg",
     "gallery": [
@@ -397,7 +397,7 @@
     "type": "Ride with Camping (tent stay)",
     "distanceKm": 450,
     "route": "Kochi → Munnar → Vattavada → Munnar → Kochi",
-    "summary": "A three-day ride through the Munnar hills to the remote border village of Vattavada, with a tent stay at Coz Kargil. The journey featured an early-morning forest trek and a visit to the scenic Pazhathottam viewpoint.",
+    "summary": "A two-day ride through the Munnar hills to the remote border village of Vattavada, with a tent stay at Coz Kargil. The journey featured an early-morning forest trek and a visit to the scenic Pazhathottam viewpoint.",
     "highlights": [
       "Tent camping in the hills",
       "Ride through the Vattavada region",
@@ -421,6 +421,7 @@
     "meetPoint": "To be announced",
     "meetTime": "To be announced",
     "difficulty": "Easy",
+    "weekendRide": true,
     "distanceKm": 250,
     "distanceLabel": "250–400 km",
     "route": "Route and itinerary to be announced",
@@ -431,6 +432,7 @@
     "whatsappLink": "",
     "rsvpNote": "Details will be announced soon.",
     "priceNote": "",
-    "instagramHighlight": ""
+    "instagramHighlight": "",
+    "interestedLink": "https://wa.me/918089213090?text=I'm%20interested%20in%20Sundowner%20B'lore%20Edition%20-%20Season%202%20(Feb%202027)"
   }
 ]

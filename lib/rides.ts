@@ -33,6 +33,8 @@ export type Ride = {
   routeGuidePdf?: string;
   dateLabel?: string;
   distanceLabel?: string;
+  weekendRide?: boolean;
+  interestedLink?: string;
 };
 
 const rides = ridesData as Ride[];
@@ -69,6 +71,7 @@ export function getRideDurationDays(ride: Ride): number {
 }
 
 export function isLongRide(ride: Ride): boolean {
+  if (ride.weekendRide) return false;
   return getRideDurationDays(ride) > 5;
 }
 

@@ -32,7 +32,7 @@ export default function RideCard({ ride }: { ride: Ride }) {
               : "bg-charcoal/80 text-cream-dim"
           }`}
         >
-          {ride.status === "upcoming" ? "Upcoming" : "Past Ride"}
+          {ride.status === "upcoming" ? "Upcoming" : "Completed"}
         </span>
       </div>
 

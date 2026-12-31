@@ -3,12 +3,19 @@ import Link from "next/link";
 import Hero from "@/components/Hero";
 import RideCard from "@/components/RideCard";
 import WhatsAppButton from "@/components/WhatsAppButton";
-import { getUpcomingRides } from "@/lib/rides";
+import { getUpcomingRides, getPastRides } from "@/lib/rides";
 import { withBasePath } from "@/lib/basePath";
 import site from "@/data/site.json";
 
 export default function HomePage() {
   const upcomingRides = getUpcomingRides();
+  const pastRides = getPastRides();
+  const recentRides = pastRides.slice(0, 3);
+  const totalDistance = pastRides.reduce(
+    (sum, ride) => sum + ride.distanceKm,
+    0
+  );
+  const yearsActive = new Date().getFullYear() - Number(site.founded) + 1;
   const nextRide = upcomingRides[0];
 
   return (
@@ -19,7 +26,7 @@ export default function HomePage() {
         tagline={site.tagline.toUpperCase()}
         subtitle={site.description}
         imageSrc="/images/hero/home-hero.jpg"
-        imageAlt="Riders on a misty mountain road at dusk"
+        imageAlt="Lake and forest landscape at dusk"
         mobileTextPosition="overlay"
         mobileTextEdge="bottom"
         textInset="tight"
@@ -80,6 +87,44 @@ export default function HomePage() {
           </Link>
         </div>
       </section>
+
+      {/* Recent expeditions */}
+      {recentRides.length > 0 && (
+        <section className="section border-t border-cream/10">
+          <div className="mb-12 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+            <div>
+              <p className="eyebrow">Completed Expeditions</p>
+              <h2 className="mt-3 text-4xl text-cream sm:text-5xl">
+                Recent Rides
+              </h2>
+            </div>
+            <Link href="/rides/archive" className="btn-secondary">
+              Explore the Archive
+            </Link>
+          </div>
+
+          <div className="grid grid-cols-3 border-y border-cream/10 py-6 text-center sm:py-8">
+            <div>
+              <p className="text-3xl text-amber sm:text-5xl">{pastRides.length}</p>
+              <p className="mt-2 text-xs uppercase tracking-wider text-cream-dim sm:text-sm">Rides</p>
+            </div>
+            <div className="border-x border-cream/10">
+              <p className="text-3xl text-amber sm:text-5xl">{totalDistance.toLocaleString("en-IN")}</p>
+              <p className="mt-2 text-xs uppercase tracking-wider text-cream-dim sm:text-sm">Kilometres</p>
+            </div>
+            <div>
+              <p className="text-3xl text-amber sm:text-5xl">{yearsActive}</p>
+              <p className="mt-2 text-xs uppercase tracking-wider text-cream-dim sm:text-sm">Years Riding</p>
+            </div>
+          </div>
+
+          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {recentRides.map((ride) => (
+              <RideCard key={ride.slug} ride={ride} />
+            ))}
+          </div>
+        </section>
+      )}
 
       {/* Upcoming rides */}
       <section className="section border-t border-cream/10">
