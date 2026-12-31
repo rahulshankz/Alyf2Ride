@@ -28,7 +28,7 @@ export default function HomePage() {
         {nextRide && (
           <Link
             href={`/rides/${nextRide.slug}`}
-            className="btn-primary hidden sm:inline-flex"
+            className="btn-primary inline-flex"
           >
             Next Ride: {nextRide.title}
           </Link>
