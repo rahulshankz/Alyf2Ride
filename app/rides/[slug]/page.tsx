@@ -41,7 +41,7 @@ export default async function RideDetailPage({ params }: Props) {
 
   return (
     <>
-      <section className="relative flex h-[52vh] min-h-[360px] items-end overflow-hidden bg-charcoal-lighter sm:h-[70vh] sm:min-h-[440px]">
+      <section className="relative flex h-[52vh] h-[52svh] min-h-[360px] items-end overflow-hidden bg-charcoal-lighter sm:h-[60vh] sm:h-[60svh] sm:min-h-[420px]">
         <Image
           src={withBasePath(ride.coverImage)}
           alt={ride.title}

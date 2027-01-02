@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { withBasePath } from "@/lib/basePath";
@@ -8,16 +8,33 @@ import type { GalleryImage } from "@/lib/gallery";
 
 export default function GalleryGrid({ images }: { images: GalleryImage[] }) {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
+  const [selectedLabel, setSelectedLabel] = useState("All");
+
+  const filterOptions = useMemo(
+    () =>
+      ["All", ...Array.from(new Set(images.map((item) => item.label))).sort((a, b) => a.localeCompare(b))],
+    [images]
+  );
+
+  const filteredImages = useMemo(
+    () => selectedLabel === "All" ? images : images.filter((item) => item.label === selectedLabel),
+    [images, selectedLabel]
+  );
 
   const close = useCallback(() => setOpenIndex(null), []);
   const showPrev = useCallback(
     () =>
-      setOpenIndex((i) => (i === null ? i : (i - 1 + images.length) % images.length)),
-    [images.length]
+      setOpenIndex((i) =>
+        i === null ? i : (i - 1 + filteredImages.length) % filteredImages.length
+      ),
+    [filteredImages.length]
   );
   const showNext = useCallback(
-    () => setOpenIndex((i) => (i === null ? i : (i + 1) % images.length)),
-    [images.length]
+    () =>
+      setOpenIndex((i) =>
+        i === null ? i : (i + 1) % filteredImages.length
+      ),
+    [filteredImages.length]
   );
 
   useEffect(() => {
@@ -37,12 +54,33 @@ export default function GalleryGrid({ images }: { images: GalleryImage[] }) {
     };
   }, [openIndex, close, showPrev, showNext]);
 
-  const active = openIndex === null ? null : images[openIndex];
+  const active = openIndex === null ? null : filteredImages[openIndex];
 
   return (
     <>
+      <div className="mb-8 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+        <p className="eyebrow">Explore by ride or trip</p>
+        <label className="flex items-center gap-3 text-sm text-cream-dim">
+          <span className="font-heading uppercase tracking-wider">Filter</span>
+          <select
+            value={selectedLabel}
+            onChange={(event) => {
+              setSelectedLabel(event.target.value);
+              setOpenIndex(null);
+            }}
+            className="min-w-48 rounded-sm border border-cream/20 bg-charcoal-light px-4 py-2.5 text-cream outline-none transition-colors focus:border-rust"
+          >
+            {filterOptions.map((label) => (
+              <option key={label} value={label}>
+                {label}
+              </option>
+            ))}
+          </select>
+        </label>
+      </div>
+
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
-        {images.map((item, index) => (
+        {filteredImages.map((item, index) => (
           <button
             key={item.src}
             type="button"
@@ -122,7 +160,7 @@ export default function GalleryGrid({ images }: { images: GalleryImage[] }) {
                 href={active.href}
                 className="text-sm text-rust hover:text-rust-light"
               >
-                View ride &rarr;
+                {active.href.startsWith("/travel/") ? "View trip" : "View ride"} &rarr;
               </Link>
             )}
           </div>

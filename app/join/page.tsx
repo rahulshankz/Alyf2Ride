@@ -39,7 +39,7 @@ export default function JoinPage() {
         subtitle="Here's how to join a ride and what we expect from every rider on the road."
         imageSrc="/images/hero/join-hero.jpg"
         imageAlt="Group of riders gathered before a ride start"
-        height="full"
+        height="tall"
         textPosition="top"
         mobileTextPosition="overlay"
         mobileTextEdge="bottom"
